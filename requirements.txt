@@ -1,0 +1,18 @@
+# =============================================================================
+# VoxAI — Dépendances Python (stack FastAPI uniquement)
+# =============================================================================
+
+# --- Framework API ---
+fastapi==0.115.12
+uvicorn==0.34.3
+pydantic==2.11.3
+pydantic-settings>=2.0.0
+python-multipart==0.0.20
+
+# --- Base de données ---
+sqlalchemy==2.0.41
+
+# --- NLP / IA ---
+transformers==4.52.3
+torch==2.7.0
+spacy==3.8.7

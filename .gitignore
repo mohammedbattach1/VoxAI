@@ -1,0 +1,32 @@
+# =============================================================================
+# VoxAI — Fichiers et dossiers ignorés par Git
+# =============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# --- Environnement ---
+.env
+*.env.local
+
+# --- Base de données locale ---
+*.db
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Node (frontend-premium) ---
+frontend-premium/node_modules/
+frontend-premium/dist/

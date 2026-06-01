@@ -1,0 +1,233 @@
+ 
+1 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+ 
+ 
+ 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une 
+agence de marketing digital 
+1. Contexte du projet 
+Les entreprises utilisent aujourd’hui de nombreux canaux numériques pour interagir avec leurs 
+clients, notamment les réseaux sociaux, les emails, les messageries instantanées et les 
+plateformes d’avis en ligne. 
+Pour une agence spécialisée en marketing digital, il est essentiel d’analyser les retours des 
+clients afin de comprendre leur perception d’un produit ou d’un service. 
+Cependant, les avis clients sont souvent dispersés sur plusieurs canaux et peuvent représenter 
+un volume important de données textuelles difficile à analyser manuellement. 
+Dans ce contexte, l’agence souhaite mettre en place un outil basé sur l’intelligence artificielle 
+capable d’analyser automatiquement les avis clients provenant de différentes sources et de 
+générer des rapports synthétiques permettant d’évaluer le sentiment global des clients. 
+Cet outil devra permettre : 
+• De Collecter et analyser les avis clients provenant de différents canaux 
+• D’Identifier le sentiment associé à chaque message 
+• De Mesurer la perception globale d’un produit ou d’un service 
+• De Générer un rapport d’analyse pour les équipes marketing 
+ 
+2. Problématique 
+Les entreprises reçoivent chaque jour de nombreux messages et commentaires de leurs clients 
+: 
+• Publications sur les réseaux sociaux 
+• Messages WhatsApp 
+• Emails de support client 
+• Avis sur des plateformes en ligne 
+L’analyse manuelle de ces messages présente plusieurs limites : 
+• Volume important de données à analyser 
+• Difficulté à identifier rapidement les tendances 
+2 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+• Risque de passer à côté d’informations importantes 
+• Manque de visibilité globale sur la perception des clients 
+Un agent IA capable d’analyser automatiquement les sentiments exprimés dans les messages 
+clients permettrait de faciliter la compréhension des attentes et des réactions des utilisateurs. 
+ 
+3. Objectifs du projet 
+L’objectif du projet est de concevoir un prototype d’application intégrant IA et automatisation 
+permettant : 
+1. De Collecter ou importer des avis clients provenant de différentes sources 
+2. D’Analyser automatiquement le sentiment des messages 
+3. De Classer les avis selon leur polarité (positif, négatif, neutre) 
+4. De Générer un rapport synthétique sur la perception d’un produit ou service 
+ 
+4. Compétences visées 
+Ce projet doit permettre aux étudiants de mobiliser les compétences suivantes. 
+Intelligence artificielle 
+• Traitement du langage naturel (NLP) 
+• Analyse de sentiment 
+• Classification de texte 
+Automatisation 
+• Automatisation du traitement des avis clients 
+• Automatisation de la génération de rapports 
+• Mise en place d’un agent IA d’analyse marketing 
+Data engineering 
+• Collecte et traitement de données textuelles 
+• Nettoyage et structuration des données 
+• Gestion de bases de données 
+Développement 
+• Développement backend 
+• Développement d’interface web 
+• Intégration d’API 
+3 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+Gestion de projet 
+• Travail en équipe 
+• Documentation technique 
+• Présentation devant un jury 
+ 
+5. Description de la solution attendue 
+La solution devra comporter trois modules principaux. 
+Module 1 – Collecte des avis clients 
+Le système doit permettre d’importer ou collecter des avis clients provenant de différentes 
+sources. 
+Exemples de sources possibles : 
+• Messages WhatsApp 
+• Emails clients 
+• Publications sur les réseaux sociaux 
+• Avis collectés via formulaires ou plateformes en ligne 
+Fonctionnalités attendues : 
+• Importation de données textuelles 
+• Stockage des avis dans une base de données 
+• Association des avis à un produit ou service donné 
+ 
+Module 2 – Analyse de sentiment 
+Le système doit analyser automatiquement le contenu des messages afin de déterminer le 
+sentiment exprimé par le client. 
+Les messages pourront être classés en différentes catégories : 
+• Sentiment positif 
+• Sentiment négatif 
+• Sentiment neutre 
+Le système pourra également : 
+• Identifier les mots clés associés aux avis 
+• Détecter les thèmes récurrents 
+• Mesurer l’intensité du sentiment exprimé 
+ 
+4 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+Module 3 – Génération de rapport d’analyse 
+Le système devra générer automatiquement un rapport permettant de synthétiser les résultats 
+de l’analyse. 
+Le rapport pourra contenir : 
+• La répartition des sentiments (positif, négatif, neutre) 
+• Les principales tendances observées 
+• Les points forts du produit ou service 
+• Les points d’amélioration mentionnés par les clients 
+Le système pourra également afficher : 
+• Des graphiques ou indicateurs de satisfaction 
+• Une évolution du sentiment dans le temps 
+ 
+6. Architecture technique recommandée 
+L’architecture suivante peut être utilisée. 
+Interface utilisateur 
+(Application web ou tableau de bord) 
+↓ 
+Backend API 
+(FastAPI ou Flask) 
+↓ 
+Modules IA 
+(NLP – analyse de sentiment – classification) 
+↓ 
+Base de données 
+(stockage des avis clients) 
+↓ 
+Sources de données 
+(messages, emails, avis en ligne) 
+ 
+7. Technologies recommandées 
+Langage : 
+5 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+• Python 
+Bibliothèques : 
+• Pandas 
+• NumPy 
+• Scikit-learn 
+• Transformers 
+• NLTK ou SpaCy 
+Interface : 
+• Streamlit 
+• Gradio 
+Backend : 
+• FastAPI 
+• Flask 
+Base de données : 
+• SQLite 
+• PostgreSQL 
+ 
+8. Organisation du travail 
+Les étudiants travailleront en équipe de 5 étudiants. 
+Chaque équipe devra répartir les rôles. 
+Chef de projet 
+Coordination du projet 
+Data engineer 
+Collecte et gestion des données 
+IA engineer (1 ou 2 étudiants) 
+Développement des modèles d’analyse de sentiment 
+Développeur (1 ou 2 étudiants) 
+Développement de l’interface et des API 
+ 
+9. Planning recommandé (8 semaines) 
+6 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+Semaine 1 
+Analyse du besoin et conception du projet 
+Semaine 2 
+Collecte et préparation des avis clients 
+Semaine 3 
+Nettoyage et structuration des données 
+Semaine 4 
+Développement du modèle d’analyse de sentiment 
+Semaine 5 
+Intégration du module d’analyse 
+Semaine 6 
+Génération des rapports et visualisations 
+Semaine 7 
+Tests et optimisation 
+Semaine 8 
+Préparation de la démonstration finale 
+ 
+10. Livrables attendus 
+Chaque équipe devra fournir. 
+1. Dépôt GitHub 
+Code source documenté 
+2. Prototype fonctionnel 
+Application démontrable 
+3. Rapport technique (10 à 15 pages) 
+Le rapport doit présenter : 
+• Contexte 
+• Problématique 
+• Architecture 
+• Technologies 
+• Démonstration 
+• Limites du projet 
+4. Présentation finale 
+Présentation de 10 minutes devant le jury 
+7 
+FQIA – PFF N°5 : Agent IA d’analyse de sentiment des avis clients pour une agence de 
+marketing digital 
+ 
+11. Critères d’évaluation 
+- Evaluation du travail et du rapport (Note unique pour le groupe) 
+Critère 
+Points 
+Compréhension du besoin 
+10 
+Qualité de l’architecture 
+10 
+Fonctionnement de l’agent IA 
+15 
+Qualité de l’analyse de sentiment 
+20 
+Qualité du prototype 
+15 
+Documentation 
+10 
+N1 Sous-Total1 : 80 points 
+- Soutenance devant un jury (Note individuelle) 
+N2 Sous-total2 : 20 points 
+Note finale = (N1+4*N2) /160 ramenée à une note pondérée sur 20. 
+ 
